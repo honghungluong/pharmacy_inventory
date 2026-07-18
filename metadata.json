@@ -1,0 +1,6 @@
+{
+  "name": "Hệ Thống Quản Lý Kho Thuốc",
+  "description": "Hệ thống quản lý thông minh danh mục thuốc, nhập xuất kho, kiểm kê, cảnh báo tự động hết hạn, tồn thấp và báo cáo tồn kho chuyên nghiệp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
